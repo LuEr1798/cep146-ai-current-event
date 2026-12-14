@@ -1,0 +1,26 @@
+# Part 4 – What's Next? (Anthony)
+
+- **New EU deadlines:** The EU AI Act's high-risk requirements have been delayed. Standalone high-risk AI systems, including those used in employment, education, biometrics and essential services, must comply by **December 2, 2027**. High-risk AI systems embedded in regulated products, such as medical devices, toys and lifts, have until **August 2, 2028**. The changes were finalized through the AI Omnibus in July 2026.
+
+  - Source: [European Commission – AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)
+  - Source: [The Brussels Times – EU pushes back start date](https://www.brusselstimes.com/2118758/eu-pushes-back-start-date-for-high-risk-ai-rules-in-surprise-deal)
+
+- **What companies must do:** Companies developing or using high-risk AI must identify and classify their AI systems, establish risk-management procedures, ensure data quality, maintain technical documentation and activity logs, provide transparency, and implement appropriate human oversight. Systems must also meet accuracy, cybersecurity and reliability requirements.
+
+- **Conformity and monitoring:** Providers must complete the required conformity assessments before placing high-risk systems on the EU market, maintain quality-management systems, and register applicable systems in the EU database. Companies must also monitor systems after deployment and address serious incidents.
+
+- **The delay does not mean companies can ignore the Act:** Other requirements are already applicable. AI literacy and prohibited-practice rules started in February 2025, general-purpose AI obligations began in August 2025, and most remaining rules became applicable in August 2026. The new prohibition concerning non-consensual intimate content and child sexual abuse material also began on December 2, 2026.
+
+- **Canada's previous legislation:** Canada's proposed Artificial Intelligence and Data Act (AIDA), included in Bill C-27, never became law. The proposal was halted by the January 2025 prorogation and subsequently lapsed with the end of the 44th Parliament. Canada therefore did not establish the comprehensive federal risk-based AI framework originally proposed by AIDA.
+
+  - Source: [Government of Canada – Senate committee briefing, February 2026](https://sencanada.ca/Content/Sen/Committee/451/SOCI/briefs/SOCI_SS-22_Brief_Follow-up_TBS_b.pdf)
+
+- **Canada's AI for All strategy:** Released June 4, 2026, the refreshed national AI strategy focuses on expanding AI adoption, improving AI literacy, supporting Canadian AI companies, building sovereign AI infrastructure, developing international partnerships, and protecting Canadians through safety and trust. Unlike the EU AI Act, it is a national strategy rather than a comprehensive binding AI law.
+
+  - Source: [Baker McKenzie – Canada's refreshed AI strategy](https://www.bakermckenzie.com/en/insights/canada-federal-government-releases-refreshed-national-ai-strategy)
+  - Source: [Government of Canada – AI for All](https://ised-isde.canada.ca/site/ised/en/canadas-national-artificial-intelligence-strategy-ai-all)
+
+- **What has changed in Canada since June 2026?** The government introduced Bill C-36, which proposes modernizing privacy legislation, including transparency and explanations for significant automated decisions. It also introduced Bill C-34, the Safe Social Media Act, which proposes safety requirements for social media platforms and certain AI chatbot services. Bill C-34 advanced to committee after passing second reading on October 29, 2026. Neither bill creates a comprehensive EU-style AI regulatory framework. As of December 14, 2026, AIDA has not been replaced by a general federal AI law.
+
+  - Source: [Parliament of Canada – Bill C-36](https://www.parl.ca/legisinfo/en/bill/45-1/c-36)
+  - Source: [Parliament of Canada – Bill C-34](https://www.parl.ca/legisinfo/en/bill/45-1/c-34)
