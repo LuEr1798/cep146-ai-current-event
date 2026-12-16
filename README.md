@@ -5,9 +5,9 @@ CEP146 · Project 2: AI Current Event · Seneca Polytechnic
 ## Team
 | Name | GitHub | Student number |
 |---|---|---|
-| Anthony Garcia | Anthony-Garcia1 | |
-| Luis Ernesto Morales Guajardo | LuEr1798 | |
-| Chen Zeng | FrankFrankFF | |
+| Anthony Garcia | Anthony-Garcia1 |049420144 |
+| Luis Ernesto Morales Guajardo | LuEr1798 |142011246 |
+| Chen Zeng | FrankFrankFF |119457265 |
 | Joshua Ignacio | joshignacio11 | |
 
 Each team member adds their own student number directly on GitHub.
