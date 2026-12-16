@@ -22,7 +22,7 @@ On May 7, 2026, the European Parliament and the Council agreed to delay key rule
 - Canada has no comprehensive AI law: its proposed AIDA died in January 2025, and its June 2026 "AI for All" strategy focuses on adoption and trust.
 
 ## Video
-YouTube (public): ADD LINK HERE
+YouTube (public): (https://www.youtube.com/watch?v=o-dZVD6PSCg)
 
 ## Discussion question
 Should Canada introduce an AI law similar to Europe's, or continue with its more flexible approach?
